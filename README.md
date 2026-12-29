@@ -22,5 +22,5 @@
         "sig": "MEUCIDp0rwZ35+O91X2NIE/iIDjuSWXWoEt56vOIoD2og2jNAiEAohgFxl44SkhlIK2xWEzd4f3R8fCrRpGLJ0M4OS2SfZw="
       }
     ]
-  }
+    }
     }
